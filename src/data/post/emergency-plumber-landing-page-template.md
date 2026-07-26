@@ -10,7 +10,7 @@ tags:
   - Mobile Optimization
   - Website
 metadata:
-  canonical: https://uxhm.co.uk/emergency-plumber-landing-page-template
+  canonical: https://uxhm.co.uk/emergency-plumber-landing-page-template/
   description: A simple emergency plumber landing page template for UK plumbers. Clear CTA, trust signals, service area, FAQs, and a fast quote form.
 ---
 
@@ -148,7 +148,7 @@ If you want, we’ll send you a **free 1‑page Quick Wins Audit (PDF)**.
 
 Request it here:
 
-**[Request your free Quick Wins Audit →](/nottingham-plumber-website-audit)**
+**[Request your free Quick Wins Audit →](/nottingham-plumber-website-audit/)**
 
 If you want us to implement the improvements, we can build a new plumber website in **7 days**.
 
@@ -157,4 +157,4 @@ If you want us to implement the improvements, we can build a new plumber website
 ## Get a fixed-price quote
 Ready to turn your website into a phone that keeps ringing? Tell us about your business and we’ll give you a **clear, fixed price** — no monthly lock-ins, no surprises.
 
-**[Get a fixed-price quote →](/contact)**
+**[Get a fixed-price quote →](/contact/)**

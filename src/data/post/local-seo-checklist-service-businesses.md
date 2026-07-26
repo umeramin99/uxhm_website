@@ -10,7 +10,7 @@ tags:
   - Conversions
   - Website
 metadata:
-  canonical: https://uxhm.co.uk/local-seo-checklist-service-businesses
+  canonical: https://uxhm.co.uk/local-seo-checklist-service-businesses/
   description: A practical UK-focused local SEO checklist for service businesses. Google Business Profile, on-page basics, reviews, citations, technical checks and conversion fixes.
 ---
 
@@ -188,7 +188,7 @@ If you want, we can send you a **free 1‑page Quick Wins Audit (PDF)** showing 
 
 Request it here:
 
-**[Request your free Quick Wins Audit →](/nottingham-plumber-website-audit)**
+**[Request your free Quick Wins Audit →](/nottingham-plumber-website-audit/)**
 
 (If you’re not a plumber, reply to the email and tell us your industry — we’ll adapt the audit.)
 
@@ -197,4 +197,4 @@ Request it here:
 ## Get a fixed-price quote
 Want the fixes done for you instead? Tell us about your business and we’ll give you a **clear, fixed price** for a fast, professional website — no monthly lock-ins, no surprises.
 
-**[Get a fixed-price quote →](/contact)**
+**[Get a fixed-price quote →](/contact/)**

@@ -11,7 +11,7 @@ tags:
   - Website
   - Conversions
 metadata:
-  canonical: https://uxhm.co.uk/wix-vs-professional-website-small-business
+  canonical: https://uxhm.co.uk/wix-vs-professional-website-small-business/
   description: An honest UK comparison of Wix versus a professionally built website for small businesses. True costs over time, speed and SEO, ownership and lock-in, and how to choose the right option.
 ---
 
@@ -108,6 +108,6 @@ The expensive mistake isn’t choosing Wix or choosing an agency — it’s payi
 
 If you’ve outgrown the DIY route — or you’d rather skip it altogether — we can help. Tell us about your business and we’ll give you a **clear, fixed price** for a fast, professional website you actually own. No monthly lock-ins, no surprises.
 
-**[Get a fixed-price quote →](/contact)**
+**[Get a fixed-price quote →](/contact/)**
 
 It’s free to ask, and you’ll know exactly where you stand.

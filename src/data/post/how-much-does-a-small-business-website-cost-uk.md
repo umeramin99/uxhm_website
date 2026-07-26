@@ -11,7 +11,7 @@ tags:
   - Fixed Price
   - Website
 metadata:
-  canonical: https://uxhm.co.uk/how-much-does-a-small-business-website-cost-uk
+  canonical: https://uxhm.co.uk/how-much-does-a-small-business-website-cost-uk/
   description: An honest UK guide to small business website costs. Real price ranges for DIY builders, freelancers and agencies, what actually drives the price, hidden ongoing costs, and how fixed-price quotes work.
 ---
 
@@ -123,6 +123,6 @@ The wrong move is paying £300 for something you’ll have to rebuild in a year,
 
 If you’d rather skip the vague “it depends” conversation, we can help. Tell us about your business and we’ll give you a **clear, fixed price** for a fast, professional website — no monthly lock-ins, no surprises.
 
-**[Get a fixed-price quote →](/contact)**
+**[Get a fixed-price quote →](/contact/)**
 
 It’s free to ask, and you’ll know exactly where you stand.

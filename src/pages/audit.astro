@@ -64,7 +64,7 @@ const metadata = {
     </div>
 
     <div class="mt-8 text-center text-sm text-muted">
-      By submitting, you agree to our <a class="text-accent underline" href="/privacy">Privacy Policy</a>.
+      By submitting, you agree to our <a class="text-accent underline" href="/privacy/">Privacy Policy</a>.
     </div>
   </section>
 
@@ -99,7 +99,7 @@ const metadata = {
 
         // Store results for the report page.
         sessionStorage.setItem('uxhm_audit_last', JSON.stringify(j));
-        window.location.href = '/audit/report';
+        window.location.href = '/audit/report/';
       } catch (e2) {
         showError(e2?.message || 'Audit failed.');
       } finally {

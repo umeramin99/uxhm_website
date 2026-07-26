@@ -9,7 +9,7 @@ tags:
   - ROI
   - Sole Trader
 metadata:
-  canonical: https://uxhm.co.uk/nottingham-plumber-website-audit-quick-wins
+  canonical: https://uxhm.co.uk/nottingham-plumber-website-audit-quick-wins/
   description: 9 quick, high-impact website fixes for Nottingham plumbers to increase calls and quote requests. Includes a free 1-page audit (PDF) from UXHM.
 ---
 
@@ -100,7 +100,7 @@ It covers:
 
 Request it here:
 
-**[Request your free Quick Wins Audit →](/nottingham-plumber-website-audit)**
+**[Request your free Quick Wins Audit →](/nottingham-plumber-website-audit/)**
 
 No obligation. If you want us to implement the fixes, we can build a new plumber website in **7 days**.
 
@@ -109,4 +109,4 @@ No obligation. If you want us to implement the fixes, we can build a new plumber
 ## Get a fixed-price quote
 Prefer to skip straight to a new website? Tell us about your business and we’ll give you a **clear, fixed price** — no monthly lock-ins, no surprises.
 
-**[Get a fixed-price quote →](/contact)**
+**[Get a fixed-price quote →](/contact/)**
