@@ -30,7 +30,11 @@ export default defineConfig({
     tailwind({
       applyBaseStyles: false,
     }),
-    sitemap(),
+    sitemap({
+      // /audit/report renders client-side from a previous audit run, so it is
+      // empty ("No report found") for any crawler that reaches it directly.
+      filter: (page) => !page.includes('/audit/report'),
+    }),
     mdx(),
     icon({
       include: {
