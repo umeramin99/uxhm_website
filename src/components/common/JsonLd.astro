@@ -8,16 +8,19 @@
  */
 
 import { I18N } from 'astrowind:config';
+import type { ImageMetadata } from 'astro';
 
 export interface BlogPostMeta {
   title: string;
   description?: string;
   publishDate?: Date;
   updateDate?: Date;
-  image?: string;
+  image?: string | ImageMetadata;
   author?: string;
   category?: { title: string } | string;
   slug: string;
+  /* Absolute canonical URL of the post, so mainEntityOfPage matches <link rel="canonical">. */
+  url?: string;
 }
 
 export interface Props {
@@ -27,7 +30,15 @@ export interface Props {
 const { post } = Astro.props as Props;
 const SITE_URL = 'https://uxhm.co.uk';
 const SITE_NAME = 'UXHM';
-const LOGO_URL = SITE_URL + '/_astro/default.D6hLHdmE_1949Vb.jpg';
+/* Stable public asset, not a content-hashed build output whose URL changes with the file. */
+const LOGO_URL = SITE_URL + '/brand/logo-dark.png';
+
+/* Post images may be an external URL string or an Astro-resolved ImageMetadata object. */
+const toAbsoluteUrl = (image: string | ImageMetadata | undefined): string => {
+  const src = typeof image === 'string' ? image : image?.src;
+  if (!src) return LOGO_URL;
+  return src.startsWith('http') ? src : SITE_URL + src;
+};
 
 const localBusiness = {
   '@context': 'https://schema.org',
@@ -52,7 +63,10 @@ const articleLd = post && {
   '@type': 'Article',
   headline: post.title,
   description: post.description,
-  image: post.image ? (post.image.startsWith('http') ? post.image : SITE_URL + post.image) : LOGO_URL,
+  image: toAbsoluteUrl(post.image),
+  ...(post.category
+    ? { articleSection: typeof post.category === 'string' ? post.category : post.category.title }
+    : {}),
   datePublished: post.publishDate?.toISOString(),
   dateModified: (post.updateDate ?? post.publishDate)?.toISOString(),
   author: { '@type': 'Person', name: post.author ?? 'Hira Saeed' },
@@ -63,7 +77,7 @@ const articleLd = post && {
   },
   mainEntityOfPage: {
     '@type': 'WebPage',
-    '@id': SITE_URL + '/' + post.slug,
+    '@id': post.url ?? SITE_URL + '/' + post.slug,
   },
   inLanguage: I18N?.language ?? 'en',
 };

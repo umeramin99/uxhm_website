@@ -45,7 +45,20 @@ const metadata = merge(
 ) as MetaData;
 ---
 
-<Layout metadata={metadata}>
+<Layout
+  metadata={metadata}
+  post={{
+    title: post.title,
+    description: post.excerpt,
+    publishDate: post.publishDate,
+    updateDate: post.updateDate,
+    image: image,
+    author: post.author,
+    category: post.category,
+    slug: post.slug,
+    url: url,
+  }}
+>
   <SinglePost post={{ ...post, image: image }} url={url}>
     {post.Content ? <post.Content /> : <Fragment set:html={post.content || ''} />}
   </SinglePost>
