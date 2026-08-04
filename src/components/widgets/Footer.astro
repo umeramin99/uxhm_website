@@ -41,17 +41,23 @@ const { socialLinks = [], secondaryLinks = [], links = [], footNote = '', theme 
         <div class="mb-2">
           <a class="inline-block font-bold text-xl" href={getHomePermalink()}>
              <div class="block dark:hidden">
-                <img 
-                  src={logoDark.src} 
-                  alt={SITE?.name} 
-                  class="h-10 w-auto transform scale-[1.8] origin-left" 
+                <img
+                  src={logoDark.src}
+                  width={logoDark.width}
+                  height={logoDark.height}
+                  alt={SITE?.name}
+                  loading="lazy"
+                  class="h-10 w-auto transform scale-[1.8] origin-left"
                 />
              </div>
              <div class="hidden dark:block">
-                <img 
-                  src={logoLight.src} 
-                  alt={SITE?.name} 
-                  class="h-10 w-auto transform scale-[1.8] origin-left" 
+                <img
+                  src={logoLight.src}
+                  width={logoLight.width}
+                  height={logoLight.height}
+                  alt={SITE?.name}
+                  loading="lazy"
+                  class="h-10 w-auto transform scale-[1.8] origin-left"
                 />
              </div>
           </a>
