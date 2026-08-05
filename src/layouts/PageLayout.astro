@@ -18,10 +18,16 @@ const isContactPage = currentPath === '/contact' || currentPath === '/contact/';
 ---
 
 <Layout metadata={metadata} post={post}>
+  <a
+    href="#main"
+    class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[60] focus:rounded-md focus:bg-primary focus:px-4 focus:py-2 focus:font-semibold focus:text-white"
+  >
+    Skip to main content
+  </a>
   <slot name="header">
     <Header {...headerData} isSticky showToggleTheme />
   </slot>
-  <main>
+  <main id="main" tabindex="-1" class="focus:outline-none">
     <slot />
   </main>
   <slot name="footer">
