@@ -10,7 +10,7 @@ tags:
   - Mobile Optimization
   - Business Strategy
 metadata:
-  canonical: https://uxhm.co.uk/5-signs-website-losing-money
+  canonical: https://uxhm.co.uk/5-signs-website-losing-money/
   description: Learn the hidden technical red flags that kill conversions. UXHM explains why speed and mobile optimization are crucial for UK sole traders in 2026.
 ---
 
@@ -82,4 +82,4 @@ Don't let a slow website be the reason you lose a job.
 
 ### Book a Performance Audit with UXHM
 
-Let's identify what's costing you money and fix it. [Get a fixed-price quote](/contact) and we'll show you exactly where your website is leaking work — and how to plug the gaps.
+Let's identify what's costing you money and fix it. [Get a fixed-price quote](/contact/) and we'll show you exactly where your website is leaking work — and how to plug the gaps.

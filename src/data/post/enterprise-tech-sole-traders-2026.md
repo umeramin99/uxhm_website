@@ -10,7 +10,7 @@ tags:
   - 2026 Trends
   - Web Performance
 metadata:
-  canonical: https://uxhm.co.uk/enterprise-tech-sole-traders-2026
+  canonical: https://uxhm.co.uk/enterprise-tech-sole-traders-2026/
   description: Local UK businesses need more than just a website in 2026. Discover how UXHM brings enterprise-level web tech to sole traders at affordable prices.
 ---
 
@@ -86,6 +86,6 @@ Ready to stop playing catch-up?
 
 Get a free strategy call with UXHM and discover how enterprise-level web technology can transform your business in 2026.
 
-**[Get a fixed-price quote →](/contact)**
+**[Get a fixed-price quote →](/contact/)**
 
 Tell us about your business and we’ll give you a clear, fixed price — no monthly lock-ins, no surprises.

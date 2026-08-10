@@ -10,7 +10,7 @@ tags:
   - Risk Management
   - Web Strategy
 metadata:
-  canonical: https://uxhm.co.uk/rented-land-trap-social-media
+  canonical: https://uxhm.co.uk/rented-land-trap-social-media/
   description: Relying solely on Facebook or Instagram is dangerous in 2026. UXHM explains why owning your platform is the only way to secure your business future.
 ---
 
@@ -82,6 +82,6 @@ At UXHM, we build "Hubs" that are designed to capture the traffic you generate o
 
 Start building your digital fortress today and stop relying on algorithms you can't control.
 
-**[Get a fixed-price quote →](/contact)**
+**[Get a fixed-price quote →](/contact/)**
 
 Tell us about your business and we’ll give you a clear, fixed price for a fast website you actually own.

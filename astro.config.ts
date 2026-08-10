@@ -26,6 +26,10 @@ export default defineConfig({
 
   output: 'static',
 
+  // Matches `trailingSlash: true` in src/config.yaml and the directory-format build that
+  // Cloudflare Pages serves at `/contact/`.
+  trailingSlash: 'always',
+
   integrations: [
     tailwind({
       applyBaseStyles: false,
