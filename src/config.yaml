@@ -1,5 +1,5 @@
 site:
-  name: uxhm
+  name: UXHM
   site: 'https://uxhm.co.uk'
   base: '/'
   trailingSlash: false
