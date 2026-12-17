@@ -1,0 +1,115 @@
+/* UXHM Ltd one-page site. Colours from the UXHM colour tokens (13 Dec 2026).
+   Vermilion appears only inside the logo file, never in this stylesheet. */
+:root {
+  --bg: #0B0F19;
+  --text: #F2F2F5;
+  --muted: #9CA3AF;
+  --line: rgba(255, 255, 255, 0.08);
+  --body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; background: var(--bg); }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  font-family: var(--body);
+  color: var(--text);
+  background-color: var(--bg);
+  /* UXHM supergraphic X (brand patterns, 13 Dec 2026): one large X off the right edge */
+  background-image: url("assets/pattern/uxhm-pattern-supergraphic-dark.svg");
+  background-repeat: no-repeat;
+  background-size: auto 100%;
+  background-position: right center;
+  -webkit-font-smoothing: antialiased;
+}
+
+main, .site-footer {
+  position: relative;
+  width: 100%;
+  max-width: 44rem;
+  margin: 0 auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+h1 { margin: 0; line-height: 0; }
+h1 img {
+  display: block;
+  width: auto;
+  height: clamp(56px, 12vw, 80px);
+  max-width: 100%;
+}
+
+.lede {
+  margin: 1.5rem 0 0;
+  max-width: 32ch;
+  font-size: clamp(1.1rem, 2.4vw, 1.3rem);
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.cta {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 2.5rem;
+  padding: 0.8rem 1.2rem;
+  border-radius: 8px;
+  background: #FFFFFF;
+  color: #0D0D0D;
+  font-weight: 600;
+  font-size: 0.975rem;
+  text-decoration: none;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+.cta:hover { background: #E2E8F0; transform: translateY(-1px); }
+.cta:focus-visible { outline: 3px solid #FFFFFF; outline-offset: 3px; }
+
+.site-footer {
+  padding-top: 1.5rem;
+  padding-bottom: 2rem;
+  border-top: 1px solid var(--line);
+  background: var(--bg); /* solid panel: no pattern behind small text */
+  max-width: none;
+  padding-left: max(1.5rem, calc((100% - 41rem) / 2));
+  padding-right: max(1.5rem, calc((100% - 41rem) / 2));
+  font-size: 0.8rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.site-footer p { margin: 0 0 0.35rem; }
+
+/* Placeholders: visible on purpose until filled. Replace the spans. */
+.todo {
+  border: 1px dashed var(--muted);
+  border-radius: 4px;
+  padding: 0 0.3em;
+  color: var(--text);
+  font-weight: 600;
+}
+
+/* Phones: move the X below the text so it never sits behind words */
+@media (max-width: 700px) {
+  body { background-size: 180vw auto; background-position: right -30vw top max(400px, 52vh); }
+  main { justify-content: flex-start; padding-top: 18vh; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cta { transition: none; }
+  .cta:hover { transform: none; }
+}

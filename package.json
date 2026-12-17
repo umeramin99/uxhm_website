@@ -10,7 +10,7 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "build": "astro build",
+    "build": "node -e \"const fs=require('fs');fs.rmSync('dist',{recursive:true,force:true});fs.cpSync('site','dist',{recursive:true})\"",
     "preview": "astro preview",
     "astro": "astro",
     "deploy": "node scripts/cf-deploy.mjs",
@@ -20,7 +20,8 @@
     "check:prettier": "prettier --check .",
     "fix": "npm run fix:eslint && npm run fix:prettier",
     "fix:eslint": "eslint --fix .",
-    "fix:prettier": "prettier -w ."
+    "fix:prettier": "prettier -w .",
+    "build:astro-old-site": "astro build"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.12",
